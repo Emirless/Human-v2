@@ -69,10 +69,6 @@
 
 <div align="center">
   <p>
-     <div align="center">
-  <p>
-     Yazının tümünü okuduğunuz zaman yapay zekaya ve zamanında temelimizin atılmasına sebep olan sosyal medyaya bakış açınız değişecek, insanlar üzerindeki etkisini fark edecek ve daha temkinli yaklaşacaksınız. Ona duyduğunuz güven, davranışlarınız, beslediğiniz duygular, onda hissettikleriniz değişecek. 
- </p>
-</div> 
+     Bu sorun yeni bir sorunmuş gibi gelebilir, ama hayır. Bu sorunun, bu bağımlılığın temelleri bizlere 10 - 15 yıl önce sosyal medyanın popüler hale gelmesi ile birlikte atıldı. Bugün karşılaştığımız şey sadece şekil ve çağ değiştirmiş hali. Burada da bizleri 10 - 15 yıl döngü teorisi karşılıyor. Geçen yıllarda günümüzdeki durum sosyal medya ile oluşmuşken şimdi yapay zeka ile yeniden karşımıza çıkmış durumda. Bir 10 - 15 yıl sonra ne olur, neye karşı bir bağımlılık geliştirir, atılan temelleri kullanmaya devam ederiz kim bilir...
  </p>
 </div> 
