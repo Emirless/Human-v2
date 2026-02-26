@@ -74,6 +74,10 @@
 </div> 
 
 <div align="center">
+  <h2></h2>
+</div>
+
+<div align="center">
   <p>
     ⚠️ PDF'i Okumak ve İncelemek İsterseniz İlgili Web Sitesinden İndirebilirsiniz ⚠️
  </p>
