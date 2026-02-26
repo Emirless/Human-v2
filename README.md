@@ -72,3 +72,9 @@
      Bu sorun yeni bir sorunmuş gibi gelebilir, ama hayır. Bu sorunun, bu bağımlılığın temelleri bizlere 10 - 15 yıl önce sosyal medyanın popüler hale gelmesi ile birlikte atıldı. Bugün karşılaştığımız şey sadece şekil ve çağ değiştirmiş hali. Burada da bizleri 10 - 15 yıl döngü teorisi karşılıyor. Geçen yıllarda günümüzdeki durum sosyal medya ile oluşmuşken şimdi yapay zeka ile yeniden karşımıza çıkmış durumda. Bir 10 - 15 yıl sonra ne olur, neye karşı bir bağımlılık geliştirir, atılan temelleri kullanmaya devam ederiz kim bilir...
  </p>
 </div> 
+
+<div align="center">
+  <p>
+    ⚠️ PDF'i Okumak ve İncelemek İsterseniz İlgili Web Sitesinden İndirebilirsiniz ⚠️
+ </p>
+</div> 
